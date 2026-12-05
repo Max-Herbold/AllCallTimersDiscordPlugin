@@ -1,3 +1,6 @@
+> [!WARNING]
+> Archived repository. This feature is now partially supported natively by the application, so this repository is no longer actively maintained.
+
 # AllCallTimers Discord Plugin
 This is a plugin designed for Discord that adds a timer to each user in a voice channel.
 
